@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Maths Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a202c; /* A dark, cavern-like background */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%233a415a' fill-opacity='0.4'%3E%3Cpath opacity='.5' d='M96 95h4v1h-4v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4V0h1v4h9V0h1v4h9V0h1v4h9V0h1v4h9V0h1v4h9V0h1v4h9V0h1v4h9V0h1v4h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9zm-1 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm9-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-9-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9z'/%3E%3Cpath d='M6 5V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h-1v-9h-9v9h-1v-9h-9v9h-1v-9h-9v9h-1v-9h-9v9h-1v-9h-9v9h-1v-9h-9v9h-1v-9h-9v9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h9V0h1v5h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9zm-1 5v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm9 10h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-9 10v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm9 10h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-9 10v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm9 10h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-10 0h-9v9h9v-9zm-9 10v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9zm10 0v9h9v-9h-9z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .themed-title {
+            font-family: 'MedievalSharp', cursive;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+        .card {
+            background-color: #2d3748; /* A slightly lighter shade for cards */
+            border: 2px solid #4a5568;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(255, 165, 0, 0.2), 0 10px 10px -5px rgba(255, 165, 0, 0.1);
+            border-color: #dd6b20; /* Fiery orange on hover */
+        }
+        .btn-primary {
+            background-color: #dd6b20; /* Fiery Orange */
+            color: white;
+            font-weight: bold;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        .btn-primary:hover {
+            background-color: #c05621;
+            transform: scale(1.05);
+            box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+        }
+        .btn-secondary {
+            background-color: #4a5568;
+            color: white;
+        }
+        .btn-secondary:hover {
+            background-color: #2d3748;
+        }
+        .option-btn {
+            display: block;
+            width: 100%;
+            text-align: left;
+            padding: 1rem;
+            background-color: #4a5568;
+            border: 2px solid #718096;
+            transition: all 0.2s ease-in-out;
+        }
+        .option-btn:hover {
+            background-color: #718096;
+            border-color: #dd6b20;
+        }
+        .option-btn.correct {
+            background-color: #38a169; /* Green */
+            border-color: #68d391;
+        }
+        .option-btn.incorrect {
+            background-color: #e53e3e; /* Red */
+            border-color: #fc8181;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-5xl">
+        <!-- Header -->
+        <header class="text-center mb-8">
+            <h1 class="themed-title text-5xl md:text-7xl text-orange-400">Dragon Maths Academy</h1>
+            <p class="text-lg text-gray-400 mt-2">Train your mind like a Dragon Rider!</p>
+        </header>
+
+        <main id="main-content">
+            <!-- Screen: Home (Key Stage Selection) -->
+            <div id="home-screen">
+                <h2 class="text-3xl font-bold text-center mb-6">Choose Your Training Level</h2>
+                <div id="key-stage-selection" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Key Stages will be dynamically inserted here -->
+                </div>
+            </div>
+
+            <!-- Screen: Topics -->
+            <div id="topics-screen" class="hidden">
+                <button id="back-to-home" class="btn-primary mb-6">&larr; Back to Levels</button>
+                <h2 id="topics-title" class="text-3xl font-bold text-center mb-6"></h2>
+                <div id="topics-list" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Topics will be inserted here -->
+                </div>
+            </div>
+
+            <!-- Screen: Lesson & Quiz -->
+            <div id="lesson-screen" class="hidden">
+                <button id="back-to-topics" class="btn-primary mb-6">&larr; Back to Topics</button>
+                <div class="card p-6 md:p-8">
+                    <h2 id="lesson-title" class="text-3xl font-bold mb-4 text-orange-400"></h2>
+                    <div id="lesson-content" class="prose prose-invert max-w-none text-gray-300 mb-8"></div>
+                    
+                    <div id="quiz-container">
+                        <h3 class="text-2xl font-bold mb-4">Dragon Challenge!</h3>
+                        <div id="question-container" class="mb-4">
+                            <p id="question-text" class="text-lg mb-4"></p>
+                            <div id="options-container" class="space-y-4"></div>
+                        </div>
+                        <div id="feedback-container" class="text-center p-4 rounded-lg my-4 hidden">
+                            <p id="feedback-text" class="font-bold text-lg"></p>
+                        </div>
+                        <div class="flex justify-between items-center mt-6">
+                           <p id="score-text" class="font-bold">Score: 0/0</p>
+                           <button id="next-question-btn" class="btn-primary hidden">Next Question &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script>
+        const curriculum = {
+            "Key Stage 1": {
+                description: "Ages 5-7 (Years 1-2)",
+                icon: '🥚',
+                topics: {
+                    "Addition & Subtraction": {
+                        lesson: `
+                            <p>Imagine you have a nest of dragon eggs. If Hiccup gives you <strong>3</strong> eggs and Astrid gives you <strong>2</strong> more, you add them together: 3 + 2 = 5 eggs! 🐉</p>
+                            <p class="mt-4">Subtraction is like when a dragon eats fish. If you have <strong>8</strong> fish and Toothless eats <strong>3</strong>, you have 8 - 3 = 5 fish left.</p>
+                        `,
+                        quiz: [
+                            { q: "You find 5 shiny pebbles. A Terrible Terror takes 2. How many are left?", o: ["2", "3", "5"], a: "3" },
+                            { q: "Gobber gives you 4 pieces of metal to practice with. You find 3 more. How many pieces do you have now?", o: ["7", "6", "1"], a: "7" },
+                            { q: "A Gronckle eats 6 rocks. It then eats 4 more. How many rocks did it eat in total?", o: ["10", "2", "9"], a: "10" }
+                        ]
+                    },
+                    "Counting in 2s, 5s, and 10s": {
+                        lesson: `
+                            <p>Vikings love to be organised! Counting in groups makes it faster.</p>
+                            <p class="mt-4"><strong>Counting in 2s:</strong> Like counting pairs of dragon wings. 2, 4, 6, 8, 10...</p>
+                            <p class="mt-2"><strong>Counting in 5s:</strong> Like counting the claws on a dragon's foot. 5, 10, 15, 20...</p>
+                            <p class="mt-2"><strong>Counting in 10s:</strong> Like counting fish in a big barrel. 10, 20, 30, 40...</p>
+                        `,
+                        quiz: [
+                            { q: "What comes after 8 when counting in 2s?", o: ["9", "10", "12"], a: "10" },
+                            { q: "If you count 5, 10, 15, what is next?", o: ["16", "25", "20"], a: "20" },
+                            { q: "You have 3 barrels with 10 fish in each. How many fish in total?", o: ["13", "30", "20"], a: "30" }
+                        ]
+                    }
+                }
+            },
+            "Key Stage 2": {
+                description: "Ages 7-11 (Years 3-6)",
+                icon: '🔥',
+                topics: {
+                    "Multiplication & Division": {
+                        lesson: `
+                            <p>Multiplication is just fast adding! If <strong>4</strong> dragons each need <strong>6</strong> fish, you can calculate 4 x 6 = 24 fish needed.</p>
+                            <p class="mt-4">Division is sharing fairly. If you have a basket of <strong>30</strong> eels and want to share them among <strong>5</strong> unhappy dragons (they hate eels!), each dragon gets 30 ÷ 5 = 6 eels.</p>
+                        `,
+                        quiz: [
+                            { q: "There are 7 Viking boats, and each boat has 5 shields. How many shields in total?", o: ["12", "35", "40"], a: "35" },
+                            { q: "You need to share 48 arrows equally among 6 archers. How many arrows does each archer get?", o: ["8", "7", "9"], a: "8" },
+                            { q: "A Deadly Nadder has 9 spines on its tail. If there are 8 Nadders, how many spines are there?", o: ["72", "64", "17"], a: "72" }
+                        ]
+                    },
+                    "Fractions": {
+                        lesson: `
+                           <p>A fraction is a part of a whole. Imagine a whole yak steak for Toothless. If you cut it into <strong>4</strong> equal pieces, each piece is <strong>1/4</strong> (one quarter).</p>
+                           <p class="mt-4">If Toothless eats <strong>3</strong> of those pieces, he has eaten <strong>3/4</strong> of the steak. The top number (<strong>numerator</strong>) is how many parts you have. The bottom number (<strong>denominator</strong>) is how many parts the whole was split into.</p>
+                        `,
+                        quiz: [
+                            { q: "A barrel is 1/2 full of water. What fraction is empty?", o: ["1/2", "1/4", "3/4"], a: "1/2" },
+                            { q: "You give a dragon 2/5 of a bucket of fish. How many fifths are left?", o: ["1/5", "3/5", "2/5"], a: "3/5" },
+                            { q: "Which is bigger, 1/3 or 1/4 of a dragon's roar?", o: ["1/4", "They are the same", "1/3"], a: "1/3" }
+                        ]
+                    }
+                }
+            },
+            "Key Stage 3": {
+                description: "Ages 11-14 (Years 7-9)",
+                icon: '🐉',
+                topics: {
+                    "Algebra": {
+                        lesson: `
+                            <p>Algebra uses letters to represent unknown numbers. It's like a puzzle!</p>
+                            <p class="mt-4">If a dragon's speed is 's', and it flies for 3 hours, the distance it travels is <strong>3s</strong>. If we know the distance is 60 miles, we can write an equation: <strong>3s = 60</strong>.</p>
+                            <p class="mt-2">To solve for 's', we divide both sides by 3: s = 60 ÷ 3. So, the speed (s) is <strong>20 miles per hour</strong>.</p>
+                        `,
+                        quiz: [
+                            { q: "If x + 5 = 12, what is x?", o: ["5", "8", "7"], a: "7" },
+                            { q: "A dragon is 'y' years old. In 10 years it will be 25. What is 'y'?", o: ["15", "35", "10"], a: "15" },
+                            { q: "Solve for 'a': 4a = 36", o: ["9", "32", "8"], a: "9" }
+                        ]
+                    },
+                    "Area and Perimeter": {
+                        lesson: `
+                            <p><strong>Perimeter</strong> is the distance around the outside of a shape. To build a fence for a dragon pen, you need to know the perimeter.</p>
+                            <p class="mt-2">For a rectangle with sides 10m and 5m, the perimeter is 10 + 5 + 10 + 5 = <strong>30m</strong>.</p>
+                            <p class="mt-4"><strong>Area</strong> is the space inside a shape. To know how much grass is in the pen, you need the area.</p>
+                            <p class="mt-2">For that same rectangle, the area is length × width: 10m × 5m = <strong>50m²</strong>.</p>
+                        `,
+                        quiz: [
+                            { q: "What is the perimeter of a square dragon pen with a side length of 8 metres?", o: ["16m", "32m", "64m²"], a: "32m" },
+                            { q: "What is the area of a rectangular training ground that is 20m long and 10m wide?", o: ["60m", "200m", "200m²"], a: "200m²" },
+                            { q: "A triangular sail has a base of 4m and a height of 6m. What is its area? (Area = 1/2 × base × height)", o: ["12m²", "24m²", "10m"], a: "12m²" }
+                        ]
+                    }
+                }
+            }
+        };
+
+        // DOM Elements
+        const homeScreen = document.getElementById('home-screen');
+        const topicsScreen = document.getElementById('topics-screen');
+        const lessonScreen = document.getElementById('lesson-screen');
+        const keyStageSelection = document.getElementById('key-stage-selection');
+        const topicsList = document.getElementById('topics-list');
+        const topicsTitle = document.getElementById('topics-title');
+        const lessonTitle = document.getElementById('lesson-title');
+        const lessonContent = document.getElementById('lesson-content');
+        const questionText = document.getElementById('question-text');
+        const optionsContainer = document.getElementById('options-container');
+        const feedbackContainer = document.getElementById('feedback-container');
+        const feedbackText = document.getElementById('feedback-text');
+        const nextQuestionBtn = document.getElementById('next-question-btn');
+        const scoreText = document.getElementById('score-text');
+
+        // App State
+        let currentKeyStage = '';
+        let currentTopic = '';
+        let currentQuiz = [];
+        let questionIndex = 0;
+        let score = 0;
+
+        // --- Navigation ---
+        document.getElementById('back-to-home').addEventListener('click', showHomeScreen);
+        document.getElementById('back-to-topics').addEventListener('click', () => showTopicsScreen(currentKeyStage));
+        nextQuestionBtn.addEventListener('click', nextQuestion);
+
+        function showScreen(screen) {
+            homeScreen.classList.add('hidden');
+            topicsScreen.classList.add('hidden');
+            lessonScreen.classList.add('hidden');
+            screen.classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        function showHomeScreen() {
+            showScreen(homeScreen);
+        }
+
+        function showTopicsScreen(keyStage) {
+            currentKeyStage = keyStage;
+            const stage = curriculum[keyStage];
+            topicsTitle.textContent = `${stage.icon} ${keyStage} Topics ${stage.icon}`;
+            topicsList.innerHTML = '';
+            for (const topic in stage.topics) {
+                const card = document.createElement('div');
+                card.className = 'card p-6 cursor-pointer';
+                card.innerHTML = `<h3 class="text-xl font-bold text-orange-400">${topic}</h3>`;
+                card.addEventListener('click', () => showLessonScreen(keyStage, topic));
+                topicsList.appendChild(card);
+            }
+            showScreen(topicsScreen);
+        }
+
+        function showLessonScreen(keyStage, topic) {
+            currentKeyStage = keyStage;
+            currentTopic = topic;
+            const lessonData = curriculum[keyStage].topics[topic];
+
+            lessonTitle.textContent = topic;
+            lessonContent.innerHTML = lessonData.lesson;
+            
+            // Start quiz
+            currentQuiz = lessonData.quiz;
+            questionIndex = 0;
+            score = 0;
+            displayQuestion();
+            updateScore();
+
+            showScreen(lessonScreen);
+        }
+
+        // --- Quiz Logic ---
+        function displayQuestion() {
+            feedbackContainer.classList.add('hidden');
+            nextQuestionBtn.classList.add('hidden');
+            
+            if (questionIndex >= currentQuiz.length) {
+                showQuizEnd();
+                return;
+            }
+
+            const q = currentQuiz[questionIndex];
+            questionText.textContent = q.q;
+            optionsContainer.innerHTML = '';
+            
+            // Shuffle options
+            const shuffledOptions = [...q.o].sort(() => Math.random() - 0.5);
+
+            shuffledOptions.forEach(option => {
+                const button = document.createElement('button');
+                button.className = 'option-btn rounded-lg';
+                button.textContent = option;
+                button.addEventListener('click', () => checkAnswer(option, q.a, button));
+                optionsContainer.appendChild(button);
+            });
+        }
+        
+        function checkAnswer(selectedOption, correctAnswer, button) {
+            const buttons = optionsContainer.querySelectorAll('button');
+            buttons.forEach(btn => btn.disabled = true); // Disable all options
+
+            if (selectedOption === correctAnswer) {
+                score++;
+                button.classList.add('correct');
+                feedbackText.textContent = "Correct! Well done, Dragon Rider!";
+                feedbackContainer.style.backgroundColor = '#2f855a';
+            } else {
+                button.classList.add('incorrect');
+                feedbackText.textContent = `Not quite! The correct answer was ${correctAnswer}.`;
+                feedbackContainer.style.backgroundColor = '#c53030';
+                // Highlight the correct answer
+                buttons.forEach(btn => {
+                    if (btn.textContent === correctAnswer) {
+                        btn.classList.add('correct');
+                    }
+                });
+            }
+            updateScore();
+            feedbackContainer.classList.remove('hidden');
+            nextQuestionBtn.classList.remove('hidden');
+        }
+
+        function nextQuestion() {
+            questionIndex++;
+            displayQuestion();
+        }
+
+        function updateScore() {
+            scoreText.textContent = `Score: ${score}/${currentQuiz.length}`;
+        }
+        
+        function showQuizEnd() {
+            questionText.textContent = `Training Complete! You scored ${score} out of ${currentQuiz.length}.`;
+            optionsContainer.innerHTML = '';
+            nextQuestionBtn.classList.add('hidden');
+            feedbackContainer.classList.remove('hidden');
+
+            let endMessage = '';
+            const percentage = (score / currentQuiz.length) * 100;
+            if (percentage === 100) {
+                endMessage = "Perfect score! You're a true Dragon Master!";
+                feedbackContainer.style.backgroundColor = '#2f855a';
+            } else if (percentage >= 70) {
+                endMessage = "Great job! You're well on your way to mastering the skies!";
+                feedbackContainer.style.backgroundColor = '#2f855a';
+            } else {
+                endMessage = "Good effort! Practice makes a perfect Dragon Rider. Try again!";
+                feedbackContainer.style.backgroundColor = '#c53030';
+            }
+            feedbackText.textContent = endMessage;
+        }
+
+
+        // --- Initial Load ---
+        function init() {
+            keyStageSelection.innerHTML = '';
+            for (const keyStage in curriculum) {
+                const stage = curriculum[keyStage];
+                const card = document.createElement('div');
+                card.className = 'card p-6 text-center cursor-pointer';
+                card.innerHTML = `
+                    <div class="text-5xl mb-4">${stage.icon}</div>
+                    <h3 class="text-2xl font-bold text-orange-400">${keyStage}</h3>
+                    <p class="text-gray-400">${stage.description}</p>
+                `;
+                card.addEventListener('click', () => showTopicsScreen(keyStage));
+                keyStageSelection.appendChild(card);
+            }
+            showHomeScreen();
+        }
+
+        init();
+    </script>
+</body>
+</html>
